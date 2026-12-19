@@ -2,7 +2,7 @@
 
 #### 💻 Front-End Developer
 
-- 🌱 Currently learning JavaScript and building real-world projects.
+- 🌱 Currently learning React.js and building real-world projects.
 - ⚡ Interested in creating modern and user-friendly web applications.
 
 ### 🛠️ Skills
